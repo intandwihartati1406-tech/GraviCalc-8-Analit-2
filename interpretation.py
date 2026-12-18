@@ -20,7 +20,7 @@ def buat_interpretasi(
 HASIL ANALISIS GRAVIMETRI
 
 Analit yang dianalisis adalah {nama_analit}
-dengan bentuk endapan {endapan}.
+dengan bentuk endapan atau hasil timbang {endapan}.
 
 Rata-rata kadar analit sebesar
 {rata_rata:.4f}% dengan standar deviasi
