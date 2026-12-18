@@ -1,5 +1,4 @@
 def hitung_faktor_gravimetri(data):
-
     fg = (
         data["koef_analit"]
         * data["massa_molar_analit"]
@@ -16,7 +15,6 @@ def hitung_gravimetri(
     massa_endapan,
     data
 ):
-
     if massa_sampel <= 0:
         raise ValueError(
             "Massa sampel harus lebih dari nol."
